@@ -1,0 +1,26 @@
+﻿PASS digits and keys map identically
+PASS embedded tempo and manual fallback
+PASS single digit duration is not stripped as measure label
+PASS headers comments measure numbers and fractional durations
+PASS ties merge without another key press
+PASS written rows advance through ties, comments and repeated labels
+PASS unnumbered rows use play order and preserve fractions
+PASS reject absent pitch before tie
+PASS reject bad duration and unsupported input
+PASS default duration applies to unmarked notes
+PASS pause releases held key and stop finishes
+PASS rest does not generate a key and repeats preserve order
+PASS stop during countdown sends no notes
+PASS infinite mode repeats until stop with one countdown
+PASS finite ten means ten total performances
+PASS session picker scope and valid import
+PASS automatic general and diagnostic logs retain exactly two app launches
+PASS disabled autosave preserves manual export and skips disabled interval
+PASS manual export includes entries before the live view limit
+PASS packaged example scores parse
+PASS reference keyboard is recognized
+PASS scaled keyboard relocated in a window is recognized
+PASS blank scene is not mistaken for the instrument
+PASS smaller keyboard with a different translation is recognized
+PASS reference tracking rejects a hidden keyboard
+RESULT 25 passed, 0 failed
