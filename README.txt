@@ -135,4 +135,4 @@ F6：开始；F7：暂停／继续；F8：停止并释放按键。
 src 文件夹包含完整C#源码。Build.bat 可使用本机 .NET Framework 编译器重新构建。
 双击 RunSelfTest.bat 可执行核心与图片识别自检，并查看 self-test-results.txt 报告。
 UI布局参考：https://github.com/mywen35-beep/XXB
-本项目代码独立编写，许可证见 LICENSE.txt。
+本项目源代码采用 GNU GPL 第 3 版（GPL-3.0-only），完整条款见 LICENSE.txt。

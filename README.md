@@ -53,4 +53,8 @@ BPM=135
 
 ## 开源许可
 
-本项目的源代码采用 **MIT 许可证**，完整条款见 [`LICENSE.txt`](LICENSE.txt)。游戏参考素材和乐曲的原有权利归各自权利人所有，MIT 许可证仅适用于本项目源代码等自有内容。
+Copyright © 2026 SevenNotePlayer contributors
+
+本项目源代码采用 **GNU General Public License v3.0 only（GPL-3.0-only）**。分发修改版时，须按 GPL v3 授权该版本，分发可执行文件时须按许可证规定向接收者提供对应源码。完整条款见 [`LICENSE.txt`](LICENSE.txt)。
+
+游戏参考素材和乐曲的原有权利归各自权利人所有。这些第三方内容的使用和再分发取决于各自的授权。
